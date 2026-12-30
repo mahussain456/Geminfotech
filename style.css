@@ -1445,3 +1445,12 @@ select.error {
     grid-template-columns: 1fr;
   }
 }
+
+.area-extra { margin-top: 18px; color: var(--muted); }
+.area-extra a, .booking-guidance a { color: var(--teal-dark); text-decoration: underline; text-underline-offset: 3px; }
+.booking-guidance { font-size: .95rem; color: var(--muted); }
+.service-landing { padding-top: 128px; }
+.service-landing h1 { font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.12; max-width: 860px; margin: 0 0 18px; }
+.service-landing .hero-copy { margin: 0 0 24px; }
+.service-landing .section { padding-top: 50px; padding-bottom: 50px; }
+.service-landing .help-list { padding-left: 24px; margin: 16px 0; }
