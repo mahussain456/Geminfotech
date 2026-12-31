@@ -185,6 +185,9 @@ section[id],main[id]{scroll-margin-top:84px}
   .call-bar .button{padding:12px;min-height:52px}
   body:not(.home){padding-bottom:0}
 }
+@media (min-width:1041px) and (max-height:800px){
+  .rooms,.room-note{order:1}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
